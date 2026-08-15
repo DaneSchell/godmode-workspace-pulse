@@ -1,0 +1,15 @@
+name: Plugin verify
+
+on:
+  push:
+    branches: [main]
+    tags: ["v*"]
+  workflow_dispatch:
+
+jobs:
+  verify:
+    uses: ReBoticsAI/GodMode-Marketplace/.github/workflows/reusable-plugin-verify.yml@b94fdcd19682
+    with:
+      godmode_ref: v0.9.1
+      validate_script: validate
+      artifact_glob: dist/**

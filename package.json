@@ -1,0 +1,13 @@
+{
+  "name": "@godmode-plugin/workspace-pulse",
+  "version": "0.1.0",
+  "license": "MIT",
+  "description": "Tiny OSS health-ping tool for the Marketplace Community catalog.",
+  "type": "module",
+  "scripts": {
+    "validate": "node scripts/validate.mjs",
+    "build": "echo Use Intelligence build_plugin (Bridge esbuild) or tsc locally"
+  },
+  "dependencies": {},
+  "devDependencies": {}
+}
