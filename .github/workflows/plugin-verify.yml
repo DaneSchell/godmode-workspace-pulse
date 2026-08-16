@@ -8,7 +8,7 @@ on:
 
 jobs:
   verify:
-    uses: ReBoticsAI/GodMode-Marketplace/.github/workflows/reusable-plugin-verify.yml@b94fdcd19682
+    uses: ReBoticsAI/GodMode-Marketplace/.github/workflows/reusable-plugin-verify.yml@b94fdcd19682e6ea776b7db13eca1eab6c8a6c49
     with:
       godmode_ref: v0.9.1
       validate_script: validate
